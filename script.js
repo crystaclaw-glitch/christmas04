@@ -50,5 +50,5 @@ async function game(){done.g=1;await say('Siap? Ketuk hadiah yang jatuh, waktuny
 async function lights(){done.t=1;await say('Pohonnya masih gelap nih. Bantuin nyalain dong, coba pencetin bola-bolanya');
  await new Promise(res=>{const d=el('b st',tree(1));M.append(d);down();let n=0;d.querySelectorAll('.bulb').forEach(b=>b.onclick=ev=>{if(b.classList.contains('on'))return;b.classList.add('on');burst(ev.clientX,ev.clientY);if(++n==8)setTimeout(res,500)})});
  await say('Nyala semuaa ✨ cantik ya');menu()}
-async function finale(){await say('Udah kebuka semua ya…');await say('sekali lagi: Selamat Natal, Solasta ❤️');await say('makasih udah jadi anak baik. sampai ketemu tahun depan!');
+async function finale(){await say('Udah kebuka semua ya…');await say('sekali lagi: Selamat Natal, Shayla ❤️');await say('makasih udah jadi anak baik. sampai ketemu tahun depan!');
  chips([['Makasih jugaa gantenggg! 🥰',async()=>{await say('hehe sama-sama cantikkk')}]])}
