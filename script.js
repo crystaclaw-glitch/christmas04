@@ -37,8 +37,8 @@ async function letter(){done.l=1;await say('Oke, ini ya…');
 <p>Janji ya, stay healthy and happy terus sama aku, biar kita masih bisa celebrate Christmas berikutnya bareng-bareng. Semoga di Christmas tahun ini dan menyambut New Year yang baru, cantikku selalu dilimpahi rezeki, endless happiness, dan segala hal baik yang selama ini kamu harapkan.</p>
 <p>May life always be kind to you, and may we have many more Christmases to celebrate together.</p>
 <p>Merry Christmas, my pretty girl!<br>— Mahen</p>`,{cls:'hw',wait:900});
-menu()}
- await say('habis ini aku punya game dan juga nyalain lampu pohon natal');menu()}
+ await say('habis ini aku punya game dan juga nyalain lampu pohon natal');
+ menu()}
 const IT=[['🎁',1],['🎁',1],['🔔',2],['⭐',3]];
 function play(){return new Promise(res=>{const d=el('b gm',`<div class="hd"><span>Tangkap hadiahnya!</span><span><b id="tl">20</b>s · <b id="sk">0</b> poin</span></div><div id="field"></div><button class="go">Mulai</button>`);M.append(d);down();
  const f=d.querySelector('#field'),go=d.querySelector('.go');let sc=0,tl=20,run=false,t1,t2;
